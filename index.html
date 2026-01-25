@@ -1,57 +1,64 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TikTok Lite Links</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Lite Links</title>
 
-<style>
-body {
-    margin: 0;
-    padding: 15px;
-    background: #111;
-    font-family: Arial, sans-serif;
-}
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-h2 {
-    color: white;
-    text-align: center;
-}
+        body {
+            margin: 0;
+            padding: 16px;
+            background: #111;
+            font-family: Arial, Helvetica, sans-serif;
+        }
 
-button {
-    width: 100%;
-    padding: 18px;
-    margin: 10px 0;
-    font-size: 18px;
-    background: #ff0050;
-    color: white;
-    border: none;
-    border-radius: 10px;
-}
-</style>
+        h2 {
+            color: #fff;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .link-btn {
+            display: block;
+            width: 100%;
+            padding: 18px;
+            margin-bottom: 12px;
+            font-size: 18px;
+            text-align: center;
+            text-decoration: none;
+            background: #ff0050;
+            color: #fff;
+            border-radius: 12px;
+            font-weight: bold;
+            transition: opacity 0.2s ease;
+        }
+
+        .link-btn:active {
+            opacity: 0.7;
+        }
+    </style>
 </head>
 
 <body>
 
-<h2>Danh sách Link</h2>
+    <h2>Danh sách Link</h2>
 
-<button onclick="openLink('https://lite.tiktok.com/t/ZS5TSr5nV/')">Link 1</button>
-<button onclick="openLink('https://lite.tiktok.com/t/ZS5TSm4C2/')">Link 2</button>
-<button onclick="openLink('https://lite.tiktok.com/t/ZS5TAjBRQ/')">Link 3</button>
-<button onclick="openLink('https://lite.tiktok.com/t/ZS5TDDaPG/')">Link 4</button>
-<button onclick="openLink('https://lite.tiktok.com/t/ZS5TU1sPm/')">Link 5</button>
-<button onclick="openLink('https://lite.tiktok.com/t/ZS5TP7kED/')">Link 6</button>
-<button onclick="openLink('https://lite.tiktok.com/t/ZS5T34Jes/')">Link 7</button>
-<button onclick="openLink('https://lite.tiktok.com/t/ZS5T3q1fx/')">Link 8</button>
-<button onclick="openLink('https://lite.tiktok.com/t/ZSa2nCbs7/')">Link 9</button>
-<button onclick="openLink('https://lite.tiktok.com/t/ZSa2nnqU5/')">Link 10</button>
-<button onclick="openLink('https://lite.tiktok.com/t/ZSa2nq8sG/')">Link 11</button>
-
-<script>
-function openLink(url) {
-    window.open(url, "_blank");
-}
-</script>
+    <a class="link-btn" href="https://lite.tiktok.com/t/ZS5TSr5nV/" target="_blank" rel="noopener">Link 1</a>
+    <a class="link-btn" href="https://lite.tiktok.com/t/ZS5TSm4C2/" target="_blank" rel="noopener">Link 2</a>
+    <a class="link-btn" href="https://lite.tiktok.com/t/ZS5TAjBRQ/" target="_blank" rel="noopener">Link 3</a>
+    <a class="link-btn" href="https://lite.tiktok.com/t/ZS5TDDaPG/" target="_blank" rel="noopener">Link 4</a>
+    <a class="link-btn" href="https://lite.tiktok.com/t/ZS5TU1sPm/" target="_blank" rel="noopener">Link 5</a>
+    <a class="link-btn" href="https://lite.tiktok.com/t/ZS5TP7kED/" target="_blank" rel="noopener">Link 6</a>
+    <a class="link-btn" href="https://lite.tiktok.com/t/ZS5T34Jes/" target="_blank" rel="noopener">Link 7</a>
+    <a class="link-btn" href="https://lite.tiktok.com/t/ZS5T3q1fx/" target="_blank" rel="noopener">Link 8</a>
+    <a class="link-btn" href="https://lite.tiktok.com/t/ZSa2nCbs7/" target="_blank" rel="noopener">Link 9</a>
+    <a class="link-btn" href="https://lite.tiktok.com/t/ZSa2nnqU5/" target="_blank" rel="noopener">Link 10</a>
+    <a class="link-btn" href="https://lite.tiktok.com/t/ZSa2nq8sG/" target="_blank" rel="noopener">Link 11</a>
 
 </body>
 </html>
